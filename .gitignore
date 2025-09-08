@@ -1,3 +1,7 @@
+# Added By Me
+bin/ffmpeg.exe
+models/*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
