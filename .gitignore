@@ -1,6 +1,6 @@
 # Added By Me
 bin/ffmpeg.exe
-models/*
+model/*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
