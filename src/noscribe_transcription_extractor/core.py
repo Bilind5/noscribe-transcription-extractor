@@ -22,7 +22,3 @@ def extract_transcription_from_video(
     convert_txt_to_srt(txt_path, srt_path)
     if remove_txt:
         os.remove(txt_path) #Clean up temp txt
-
-extract_transcription_from_video(
-     "temp_audio.wav",  "de", "temp_txt.txt", "temp_txt.srt", r"C:\Users\bilin\OneDrive\Desktop\bin\ffmpeg.exe", r"C:\Users\bilin\OneDrive\Desktop\model", r"F:\tst.mp4"
-)
